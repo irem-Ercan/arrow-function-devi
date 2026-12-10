@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function Ödevi</title>
+        <style>
+   .ad-soyad {
+            background-color: #011220; 
+            color: #ffffff;            
+            text-align: center;       
+            padding: 20px 10px;       
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .ad-soyad p {
+            margin: 0;                
+        }
+    </style>
+</head>
+<body>
+<h3>Döviz Hesaplama</h3>
+<input type="number" id="price" >
+<button onclick="calistir()">Hesapla</button>
+<p id="dolarSonuc"></p>
+<br><hr>
+
+<h3>KDV Hesaplama</h3>
+<input id="price" type="number" >
+<button onclick="calistir()"> KDV Hesapla</button>
+<p id="kdvliSonuc"></p>
+<br><hr>
+
+<h3>İndirim Hesaplama</h3>
+<input type="number" id="indirimFiyat">
+<button onclick="indirimCalistir()">Hesapla</button>
+<p id="indirimSonuc"></p>
+<br><hr>
+
+<h3>Yakıt Hesaplama</h3>
+<input type="number" id="mesafe" >
+<button onclick="yakitCalistir()">Hesapla</button>
+<p id="yakitSonuc"></p>
+<hr><br>
+
+<h3>Fatura Hesaplama</h3>
+<input type="number" id="elektrik" >
+<button onclick="faturaCalistir()">Hesapla</button>
+<p id="faturaSonuc"></p>
+<p id="faturaDurum"></p>
+<br><hr>
+
+<h3>Kargo Hesaplama</h3>
+<input type="number" id="sepet" >
+<button onclick="kargoCalistir()">Hesapla</button>
+<p id="kargoSonuc"></p>
+<br><hr>
+
+<h3>Otopark Hesaplama</h3>
+<input type="number" id="saat" >
+<button onclick="otoparkCalistir()">Hesapla</button>
+<p id="otoparkSonuc"></p>
+<br><hr>
+
+<h3>İnternet Kullanım Kontrolü</h3>
+<input type="number" id="internet" >
+<button onclick="internetCalistir()">Hesapla</button>
+<p id="internetSonuc"></p>
+<br><hr>
+
+<h3>Taksi Ücreti Hesaplama</h3>
+<input type="number" id="mesafeTaksi" >
+<button onclick="taksiCalistir()">Hesapla</button>
+<p id="taksiSonuc"></p>
+<br><hr>
+
+<h3>Restoran Hesap Paylaştırma</h3>
+<input type="number" id="hesap" placeholder="Hesap tutarı">
+<input type="number" id="oran" placeholder="Bahşiş oranı (%)">
+<input type="number" id="kisi" placeholder="Kişi sayısı">
+<button onclick="restoranCalistir()">Hesapla</button>
+<p id="restoranSonuc"></p>
+<br><hr>
+
+ <footer class="ad-soyad">
+        <p>İrem Ercan</p>
+        <p>Öğrenci No:2605903014</p>
+    </footer>
+ <script src="script1.js"></script>
+</body>
+</html>
